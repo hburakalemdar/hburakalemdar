@@ -14,5 +14,3 @@ I focus on **Go backend services**, **distributed systems**, and building small,
 - **Backend & Infra:** Go (`Echo`, `pgx`), PostgreSQL, Docker, GitHub Actions
 - **AI & Tooling:** Python (CLI, automation, evaluation & verification pipelines)
 - **Frontend:** Vue 3, React, TypeScript
-
-[LinkedIn](https://www.linkedin.com/in/burak-halit-alemdar-a59306297/)
